@@ -1,0 +1,348 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    width: 350px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0f0f17;
+    color: #ffffff;
+}
+
+.container {
+    padding: 22px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #292938;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 800;
+    margin: 0;
+    letter-spacing: -1px;
+}
+
+header h1 span {
+    color: #a855f7;
+}
+
+header p {
+    color: #9999aa;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+/* Features */
+main h2 {
+    font-size: 15px;
+    margin: 22px 0 14px;
+    color: #c4b5fd;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: #1b1b29;
+    border: 1px solid #292938;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+.feature:hover {
+    background: #242438;
+    border-color: #a855f7;
+}
+
+.feature strong {
+    font-size: 13px;
+}
+
+.feature p {
+    color: #9999aa;
+    font-size: 11px;
+    margin: 5px 0 0;
+}
+
+/* Toggle switches */
+.feature input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 40px;
+    height: 22px;
+    background: #444457;
+    border-radius: 20px;
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+    transition: background 0.2s;
+}
+
+.feature input[type="checkbox"]::before {
+    content: "";
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    top: 3px;
+    left: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: transform 0.2s;
+}
+
+.feature input[type="checkbox"]:checked {
+    background: #a855f7;
+}
+
+.feature input[type="checkbox"]:checked::before {
+    transform: translateX(18px);
+}
+
+.feature input[type="checkbox"]:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 3px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    border-top: 1px solid #292938;
+    padding-top: 14px;
+    margin-top: 20px;
+}
+
+footer p {
+    font-size: 11px;
+    color: #77778a;
+}
+
+
+/* =====================================
+   VIEWIFY - CUSTOM HOMEPAGE
+   ===================================== */
+
+.custom-videos {
+    margin-top: 22px;
+    padding: 18px;
+    background: #1b1b29;
+    border: 1px solid #35354a;
+    border-radius: 14px;
+}
+
+.custom-videos h2 {
+    color: #c4b5fd;
+    font-size: 17px;
+    margin: 0 0 8px;
+}
+
+.custom-videos > p {
+    color: #9999aa;
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+/* Input label */
+.custom-videos label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #dddded;
+}
+
+/* YouTube URL input */
+#videoUrl {
+    width: 100%;
+    padding: 12px;
+    background: #10101b;
+    border: 1px solid #3a3a50;
+    border-radius: 9px;
+    color: white;
+    font-size: 12px;
+    outline: none;
+    transition: 0.2s;
+}
+
+#videoUrl:focus {
+    border-color: #a855f7;
+    box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.15);
+}
+
+#videoUrl::placeholder {
+    color: #77778a;
+}
+
+/* Add video button */
+#addVideo {
+    width: 100%;
+    margin-top: 12px;
+    padding: 12px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #9333ea, #a855f7);
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#addVideo:hover {
+    background: linear-gradient(135deg, #a855f7, #c084fc);
+    transform: translateY(-1px);
+}
+
+#addVideo:active {
+    transform: scale(0.98);
+}
+
+#addVideo:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 3px;
+}
+
+/* Status messages */
+#videoStatus {
+    font-size: 12px;
+    margin-top: 10px;
+    min-height: 16px;
+    color: #a78bfa;
+}
+
+/* Pinned videos heading */
+.custom-videos h3 {
+    font-size: 13px;
+    color: #ffffff;
+    margin: 20px 0 12px;
+}
+
+/* Pinned videos container */
+#pinnedVideos {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Individual pinned video */
+.pinned-video {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    background: #10101b;
+    border: 1px solid #303045;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.pinned-video:hover {
+    border-color: #a855f7;
+}
+
+/* Video thumbnail */
+.pinned-video img {
+    width: 85px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+/* Video details */
+.pinned-video-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.pinned-video-info a {
+    display: block;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.pinned-video-info a:hover {
+    color: #c084fc;
+}
+
+/* Remove button */
+.remove-video {
+    background: #3b1c2a;
+    border: none;
+    color: #fb7185;
+    padding: 7px 9px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.remove-video:hover {
+    background: #5a2539;
+}
+
+/* Empty state */
+#pinnedVideos > p {
+    color: #77778a;
+    font-size: 12px;
+    text-align: center;
+    padding: 12px;
+    margin: 0;
+}
+
+/* Clickable pinned video cards */
+
+.pinned-video-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    min-width: 0;
+    color: white;
+    text-decoration: none;
+}
+
+.pinned-video-link:hover strong {
+    color: #c084fc;
+}
+
+.pinned-video-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.pinned-video-info strong {
+    font-size: 12px;
+    line-height: 1.4;
+    color: #ffffff;
+    overflow-wrap: anywhere;
+}
+
+.pinned-channel {
+    color: #9999aa;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+#addVideo:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.pinned-video-link:focus-visible {
+    outline: 2px solid #c084fc;
+    outline-offset: 3px;
+    border-radius: 5px;
+}

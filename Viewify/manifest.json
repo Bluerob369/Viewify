@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Viewify",
+  "version": "0.3.0",
+  "description": "Upgrade YouTube with channel analytics, pinned videos, CleanTube and customisation tools!",
+
+  "action": {
+    "default_title": "Viewify",
+    "default_popup": "popup.html"
+  },
+
+  "permissions": [
+    "storage"
+  ],
+
+  "host_permissions": [
+    "https://www.youtube.com/*"
+  ],
+
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "content.js",
+        "channel-stats.js",
+        "video-settings.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "pinned.html",
+        "pinned.js"
+      ],
+      "matches": [
+        "https://www.youtube.com/*"
+      ]
+    }
+  ]
+}

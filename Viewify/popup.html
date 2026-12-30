@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Viewify</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<div class="container">
+
+    <header>
+        <h1>Viewify<span>+</span></h1>
+        <p>Upgrade your YouTube experience</p>
+    </header>
+
+    <main>
+        <h2>Features</h2>
+
+        <div class="feature">
+            <div>
+                <strong>No-Ads</strong>
+                <p>Enjoy fewer interruptions</p>
+            </div>
+            <input type="checkbox" id="noAds">
+        </div>
+
+        <div class="feature">
+            <div>
+                <strong>Channel Stats+</strong>
+                <p>Explore channel analytics</p>
+            </div>
+            <input type="checkbox" id="channelStats">
+        </div>
+
+        <div class="feature">
+            <div>
+                <strong>CleanTube</strong>
+                <p>Customise your homepage</p>
+            </div>
+            <input type="checkbox" id="cleanTube">
+        </div>
+
+        <div class="feature">
+            <div>
+                <strong>Video Analyzer</strong>
+                <p>Discover video insights</p>
+            </div>
+            <input type="checkbox" id="videoAnalyzer">
+        </div>
+
+        <section class="custom-videos">
+            <h2>📌 Custom Homepage</h2>
+            <p>Pin your favourite videos to YouTube.</p>
+
+            <label for="videoUrl">YouTube video link</label>
+
+            <input
+                    type="url"
+                    id="videoUrl"
+                    placeholder="Paste a YouTube video URL"
+            >
+
+            <button type="button" id="addVideo">
+                + Add Video
+            </button>
+
+            <p id="videoStatus" role="status"></p>
+
+            <h3>Your Pinned Videos</h3>
+            <div id="pinnedVideos">
+                <p>No pinned videos yet.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Viewify v0.1.0 Alpha</p>
+    </footer>
+
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>
